@@ -1,0 +1,4 @@
+id,zh,en,n_zh,n_en,cosine,status,r_zh_neighbors,r_en_neighbors,neighborhood_r,neighborhood_status
+T01,哮喘,asthma,2,3,0.444695,ok,0.884976,0.587496,0.736236,ok
+T02,肺炎,pneumonia,3,3,0.587086,ok,0.648402,0.140828,0.394615,ok
+T03,高血压,high blood pressure,3,3,0.683378,ok,0.405110,0.590399,0.497754,ok
