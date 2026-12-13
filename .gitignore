@@ -1,0 +1,17 @@
+# Keep local corpora, runs and model downloads out of Git.
+*
+!/.gitignore
+!/README.md
+!/pyproject.toml
+!/term_contexts/
+!/term_contexts/*.py
+!/tests/
+!/tests/test_*.py
+!/examples/
+!/examples/asthma.md
+!/examples/terms.csv
+!/examples/sentences.jsonl
+!/examples/embeddings.npz
+!/examples/scores.csv
+!/examples/anchors.csv
+!/examples/neighbors.csv
